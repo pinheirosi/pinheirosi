@@ -8,23 +8,16 @@ Meu foco é unir infraestrutura robusta e conectividade com desenvolvimento de s
 
 ### 🛠️ Tecnologias e Ferramentas
 
-**🌐 Redes & Infraestrutura**
-![Linux](https://shields.io)
-![Cisco](https://shields.io)
-![Proxmox](https://shields.io)
-![Zabbix](https://shields.io)
-![Docker](https://shields.io)
-
-**💻 Programação & Dados**
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Git](https://shields.io)
+| 🌐 Redes & Infraestrutura | 💻 Programação & Dados |
+| :--- | :--- |
+| • **Sistemas:** Linux (Debian / Ubuntu) | • **Linguagens:** Python, JavaScript |
+| • **Redes:** Cisco, MikroTik, TCP/IP, VLANs | • **Web:** HTML5, CSS3 |
+| • **Virtualização:** Proxmox, Docker | • **Versionamento:** Git & GitHub |
+| • **Monitoramento:** Zabbix, Grafana | • **Banco de Dados:** SQL |
 
 ---
 
 ### 📂 Como organizo meus projetos aqui
-* **infra- / redes-**: Topologias, configurações de servidores, virtualização e monitoramento.
-* **dev- / app-**: Sistemas, páginas web e lógica de programação (ADS).
-* **auto- / devops-**: Scripts que unem programação e redes para automatizar tarefas.
+* **`infra-` / `redes-`**: Topologias, configurações de servidores, virtualização e monitoramento.
+* **`dev-` / `app-`**: Sistemas, páginas web e lógica de programação (ADS).
+* **`auto-` / `devops-`**: Scripts que unem programação e redes para automatizar tarefas
