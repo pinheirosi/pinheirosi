@@ -10,14 +10,15 @@ Meu foco é unir infraestrutura robusta e conectividade com desenvolvimento de s
 
 | 🌐 Redes & Infraestrutura | 💻 Programação & Dados |
 | :--- | :--- |
-| • **Sistemas:** Linux (Debian / Ubuntu) | • **Linguagens:** Python, JavaScript, Java |
+| • **Infra Física:** Cabeamento Estruturado, Racks, Patch Panels | • **Linguagens:** Python, JavaScript, Java |
 | • **Redes:** Cisco, MikroTik, TCP/IP, VLANs | • **Web & Conceitos:** HTML5, CSS3, Engenharia de Software |
+| • **Sistemas:** Linux (Debian / Ubuntu) | • **Modelagem:** UML, Banco de Dados (SQL) |
 | • **Virtualização:** Proxmox, Docker | • **Versionamento:** Git & GitHub |
-| • **Monitoramento:** Zabbix, Grafana | • **Banco de Dados:** SQL |
+| • **Monitoramento:** Zabbix, Grafana | • **Automação:** Scripts e Integração de Sistemas |
 
 ---
 
 ### 📂 Como organizo meus projetos aqui
-* **`infra-` / `redes-`**: Topologias, configurações de servidores, virtualização e monitoramento.
+* **`infra-` / `redes-`**: Topologias, projetos de cabeamento, servidores, virtualização e monitoramento.
 * **`dev-` / `app-`**: Sistemas, páginas web e lógica de programação (ADS).
 * **`auto-` / `devops-`**: Scripts que unem programação e redes para automatizar tarefas.
