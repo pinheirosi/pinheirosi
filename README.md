@@ -10,7 +10,8 @@ Meu foco é unir infraestrutura robusta e conectividade com desenvolvimento de s
 
 | 🌐 Redes & Infraestrutura | 💻 Programação & Dados |
 | :--- | :--- |
-| • **Sistemas:** Linux (Debian / Ubuntu) | • **Linguagens:** Python, JavaScript, java Engenharia de software |
+| • **Sistemas:** Linux (Debian / Ubuntu) | • **Linguagens:** Python, JavaScript, Java
+                                          |  Engenharia de software |
 | • **Redes:** Cisco, MikroTik, TCP/IP, VLANs | • **Web:** HTML5, CSS3 |
 | • **Virtualização:** Proxmox, Docker | • **Versionamento:** Git & GitHub |
 | • **Monitoramento:** Zabbix, Grafana | • **Banco de Dados:** SQL |
