@@ -20,5 +20,5 @@ Meu foco é unir infraestrutura robusta e conectividade com desenvolvimento de s
 
 ### 📂 Como organizo meus projetos aqui
 * **`infra-` / `redes-`**: Topologias, projetos de cabeamento, servidores, virtualização e monitoramento.
-* **`dev-` / `app-`**: Sistemas, páginas web e lógica de programação (ADS).
+* **`dev-` / `app-`**: Sistemas, páginas web e lógica de programação.
 * **`auto-` / `devops-`**: Scripts que unem programação e redes para automatizar tarefas.
