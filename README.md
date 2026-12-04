@@ -1,6 +1,6 @@
 ### Olá! Eu sou o Pinheiro 👋
 
-Estudante de **Técnico em Redes de Computadores (SENAI)** e graduando em **Análise e Desenvolvimento de Sistemas (ADS)**. 
+Estudante de **Técnico em Redes de Computadores (SENAI)** e graduando em ** BACHARELADO EM SISTEMAS DE INFORMAÇÕES (UFPI)**. 
 
 Meu foco é unir infraestrutura robusta e conectividade com desenvolvimento de software e automação.
 
